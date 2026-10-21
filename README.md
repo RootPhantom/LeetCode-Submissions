@@ -1,0 +1,33 @@
+# LeetCode Solutions 💻
+
+This repository contains my solutions to LeetCode problems that I practice and solve while learning Data Structures and Algorithms (DSA).
+
+## 🛠️ Language
+- C++, PostgreSQL
+
+## 🎯 Goals
+- Improve problem-solving skills.
+- Strengthen DSA concepts.
+- Practice coding consistently.
+- Track my progress throughout my DSA journey.
+
+## 📂 Topics
+- Arrays
+- Strings
+- Hashing
+- Binary Search
+- Linked Lists
+- Stacks and Queues
+- Trees and Graphs
+- Dynamic Programming
+- And more...
+
+## 📈 Progress
+I will keep updating this repository as I solve more problems.
+
+## 👨‍💻 Platform
+[LeetCode](https://leetcode.com/)
+
+---
+
+⭐ This repository is a record of my learning journey and consistent practice.
