@@ -31,3 +31,11 @@ I will keep updating this repository as I solve more problems.
 ---
 
 ⭐ This repository is a record of my learning journey and consistent practice.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [2469-convert-the-temperature](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2469-convert-the-temperature) |
+<!---LeetCode Topics End-->
