@@ -38,4 +38,8 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [2469-convert-the-temperature](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2469-convert-the-temperature) |
+## Array
+|  |
+| ------- |
+| [3942-minimum-operations-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 <!---LeetCode Topics End-->
