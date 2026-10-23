@@ -41,6 +41,7 @@ I will keep updating this repository as I solve more problems.
 ## Array
 |  |
 | ------- |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Tree
 |  |
@@ -58,4 +59,8 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [0637-average-of-levels-in-binary-tree](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 <!---LeetCode Topics End-->
