@@ -42,4 +42,20 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+## Tree
+|  |
+| ------- |
+| [0637-average-of-levels-in-binary-tree](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0637-average-of-levels-in-binary-tree](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0637-average-of-levels-in-binary-tree](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0637-average-of-levels-in-binary-tree](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
 <!---LeetCode Topics End-->
