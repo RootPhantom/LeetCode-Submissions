@@ -41,6 +41,7 @@ I will keep updating this repository as I solve more problems.
 ## Array
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Tree
@@ -62,5 +63,14 @@ I will keep updating this repository as I solve more problems.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3644-maximum-k-to-sort-a-permutation) |
+## Hash Table
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
+## Sorting
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
