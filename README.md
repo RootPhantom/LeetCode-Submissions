@@ -37,6 +37,7 @@ I will keep updating this repository as I solve more problems.
 ## Math
 |  |
 | ------- |
+| [2409-count-days-spent-together](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2409-count-days-spent-together) |
 | [2469-convert-the-temperature](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2469-convert-the-temperature) |
 ## Array
 |  |
@@ -73,4 +74,8 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
+## String
+|  |
+| ------- |
+| [2409-count-days-spent-together](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2409-count-days-spent-together) |
 <!---LeetCode Topics End-->
