@@ -45,6 +45,7 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0636-exclusive-time-of-functions](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
@@ -103,6 +104,7 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0636-exclusive-time-of-functions](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0636-exclusive-time-of-functions) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 ## Simulation
 |  |
