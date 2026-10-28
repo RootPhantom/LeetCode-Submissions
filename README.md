@@ -43,6 +43,7 @@ I will keep updating this repository as I solve more problems.
 ## Array
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0636-exclusive-time-of-functions](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0636-exclusive-time-of-functions) |
@@ -122,5 +123,6 @@ I will keep updating this repository as I solve more problems.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 <!---LeetCode Topics End-->
