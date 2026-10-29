@@ -11,16 +11,11 @@
 class Solution {
 public:
     int getDecimalValue(ListNode* head) {
-        vector<int> bin;
+        int ans = 0;
         ListNode *temp = head;
         while(temp){
-            bin.push_back(temp->val);
+            ans = ans * 2 + temp->val;
             temp = temp->next;
-        }
-        int n = bin.size();
-        int ans = 0;
-        for(int i = 0; i < n; i++){
-            ans += bin[i] * pow(2, n - i - 1);
         }
         return ans;
     }
