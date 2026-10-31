@@ -55,6 +55,7 @@ I will keep updating this repository as I solve more problems.
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3665-twisted-mirror-path-count](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Tree
@@ -107,6 +108,7 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3665-twisted-mirror-path-count](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
 |  |
@@ -128,6 +130,7 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [0118-pascals-triangle](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0119-pascals-triangle-ii) |
+| [3665-twisted-mirror-path-count](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Linked List
 |  |
