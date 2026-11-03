@@ -43,6 +43,7 @@ I will keep updating this repository as I solve more problems.
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2409-count-days-spent-together](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2409-count-days-spent-together) |
 | [2469-convert-the-temperature](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2469-convert-the-temperature) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Array
 |  |
 | ------- |
@@ -60,6 +61,7 @@ I will keep updating this repository as I solve more problems.
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3665-twisted-mirror-path-count) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Tree
