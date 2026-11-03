@@ -55,6 +55,7 @@ I will keep updating this repository as I solve more problems.
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0636-exclusive-time-of-functions](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
+| [0739-daily-temperatures](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -122,6 +123,7 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0636-exclusive-time-of-functions](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0636-exclusive-time-of-functions) |
+| [0739-daily-temperatures](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Simulation
@@ -131,6 +133,7 @@ I will keep updating this repository as I solve more problems.
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Dynamic Programming
 |  |
