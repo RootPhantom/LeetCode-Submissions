@@ -43,6 +43,7 @@ I will keep updating this repository as I solve more problems.
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2409-count-days-spent-together](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2409-count-days-spent-together) |
 | [2469-convert-the-temperature](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2469-convert-the-temperature) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Array
 |  |
@@ -60,6 +61,7 @@ I will keep updating this repository as I solve more problems.
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3665-twisted-mirror-path-count) |
@@ -97,6 +99,7 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Sorting
 |  |
 | ------- |
@@ -143,6 +146,7 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [0118-pascals-triangle](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0119-pascals-triangle-ii) |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Linked List
@@ -156,6 +160,7 @@ I will keep updating this repository as I solve more problems.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -165,4 +170,8 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0084-largest-rectangle-in-histogram) |
+## Sliding Window
+|  |
+| ------- |
+| [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 <!---LeetCode Topics End-->
