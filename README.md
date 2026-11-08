@@ -59,6 +59,7 @@ I will keep updating this repository as I solve more problems.
 | [0645-set-mismatch](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0645-set-mismatch) |
 | [0739-daily-temperatures](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -77,12 +78,14 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [0637-average-of-levels-in-binary-tree](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0637-average-of-levels-in-binary-tree](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
@@ -114,11 +117,13 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -174,4 +179,8 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+## Counting
+|  |
+| ------- |
+| [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
 <!---LeetCode Topics End-->
