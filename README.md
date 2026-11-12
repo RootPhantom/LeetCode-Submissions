@@ -62,6 +62,7 @@ I will keep updating this repository as I solve more problems.
 | [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3644-maximum-k-to-sort-a-permutation) |
