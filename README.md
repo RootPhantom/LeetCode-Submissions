@@ -41,6 +41,7 @@ I will keep updating this repository as I solve more problems.
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1352-product-of-the-last-k-numbers](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2409-count-days-spent-together](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2409-count-days-spent-together) |
 | [2469-convert-the-temperature](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2469-convert-the-temperature) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -60,6 +61,7 @@ I will keep updating this repository as I solve more problems.
 | [0739-daily-temperatures](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0739-daily-temperatures) |
 | [1254-number-of-closed-islands](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
+| [1352-product-of-the-last-k-numbers](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -184,4 +186,16 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1267-count-servers-that-communicate) |
+## Design
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
+## Data Stream
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
+## Prefix Sum
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
