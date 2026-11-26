@@ -44,6 +44,7 @@ I will keep updating this repository as I solve more problems.
 | [1352-product-of-the-last-k-numbers](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2409-count-days-spent-together](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2409-count-days-spent-together) |
 | [2469-convert-the-temperature](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2469-convert-the-temperature) |
+| [3360-stone-removal-game](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -145,6 +146,7 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
+| [3360-stone-removal-game](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3360-stone-removal-game) |
 ## Monotonic Stack
 |  |
 | ------- |
