@@ -119,6 +119,7 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [2409-count-days-spent-together](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2409-count-days-spent-together) |
+| [3884-first-matching-character-from-both-ends](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Union-Find
 |  |
@@ -237,4 +238,8 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1201-ugly-number-iii) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
