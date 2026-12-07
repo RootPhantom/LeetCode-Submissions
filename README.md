@@ -118,6 +118,7 @@ I will keep updating this repository as I solve more problems.
 ## String
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -160,6 +161,7 @@ I will keep updating this repository as I solve more problems.
 | ------- |
 | [0118-pascals-triangle](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/0119-pascals-triangle-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -242,4 +244,8 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3884-first-matching-character-from-both-ends) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
