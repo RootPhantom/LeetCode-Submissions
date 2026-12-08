@@ -67,6 +67,7 @@ I will keep updating this repository as I solve more problems.
 | [1352-product-of-the-last-k-numbers](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1441-build-an-array-with-stack-operations](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [2256-minimum-average-difference](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -207,6 +208,7 @@ I will keep updating this repository as I solve more problems.
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/RootPhantom/LeetCode-Submissions/tree/master/2256-minimum-average-difference) |
 ## Enumeration
 |  |
 | ------- |
